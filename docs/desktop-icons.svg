@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="100" viewBox="0 0 384 100" fill="none" stroke="#c5cedb" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round">
+  <title>UndoCore desktop icons</title>
+  <!-- Export at native size to undocore/desktop-icons.png with a transparent background.
+       Each group in the first two rows occupies 20px. Offsets are in desktop_style.py. -->
+  <g transform="translate(0 0)">
+    <path d="M2 15.5V4.6Q2 3.1 3.5 3.1H8L10 5.6H16.5Q18 5.6 18 7V15.5Q18 17 16.5 17H3.5Q2 17 2 15.5Z"/>
+  </g>
+  <g transform="translate(20 0)">
+    <circle cx="7.5" cy="6.5" r="3"/><path d="M2 16v-1a4 4 0 0 1 4-3h3a4 4 0 0 1 4 3v1M13 3.8q4 2.6 0 5.3M15 12q3 1 3 4"/>
+  </g>
+  <g transform="translate(40 0)"><path d="M5 3.5L16.5 10 5 16.5Z"/></g>
+  <g transform="translate(60 0)"><path d="M10 3v14M3 10h14"/></g>
+  <g transform="translate(80 0)"><path d="M2 10Q10 -3 18 10 10 23 2 10Z"/><circle cx="10" cy="10" r="2.75"/></g>
+  <g transform="translate(100 0)"><path d="M2 10h4l2-7 4 14 2-7h4"/></g>
+  <g transform="translate(120 0)"><path d="M3 4v5h5M3.3 8.4A7 7 0 1 1 4 14"/><path d="M10 6v4l3 2"/></g>
+  <g transform="translate(140 0)" stroke="#071e16" stroke-width="1.8"><path d="M3 4v5h5M3.3 8.4A7 7 0 1 1 4 14"/></g>
+  <g transform="translate(160 0)" stroke="#9daec3"><path d="M3 5l5 5-5 5M10 15h7"/></g>
+  <g transform="translate(180 0)" stroke="#9daec3"><path d="M9 3l8 8M10 4l-4 6-3 1 6 6 1-3 6-4M6 14l-4 4"/></g>
+  <g transform="translate(200 0)" stroke="#9daec3"><path d="M10 2l7 3v5q-1 5-7 8-6-3-7-8V5zM7 10l2 2 4-4"/></g>
+  <g transform="translate(220 0)" stroke="#9daec3"><path d="M3 5q7-5 14 0v10q-7 5-14 0zM3 5q7 5 14 0M3 10q7 5 14 0"/></g>
+  <g transform="translate(240 0)"><path d="M12 5l-5 5 5 5"/></g>
+  <g transform="translate(260 0)"><path d="M8 5l5 5-5 5"/></g>
+  <g transform="translate(280 0)" stroke="#052519"><path d="M2 15.5V4.6Q2 3.1 3.5 3.1H8L10 5.6H16.5Q18 5.6 18 7V15.5Q18 17 16.5 17H3.5Q2 17 2 15.5Z"/></g>
+  <g transform="translate(300 0)" stroke="#9daec3"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2"/></g>
+  <g transform="translate(320 0)" stroke="#ff8c85"><rect x="5" y="5" width="10" height="10" rx="1.5"/></g>
+  <g transform="translate(340 0)" stroke="#9daec3"><path d="M7 6v8M13 6v8" stroke-width="2.25"/></g>
+  <g transform="translate(360 0)" stroke="#9daec3"><path d="M3 4v5h5M3.3 8.4A7 7 0 1 1 4 14"/></g>
+  <g transform="translate(0 20)" stroke="#64ebb0"><circle cx="10" cy="10" r="7"/><path d="M6.8 10l2.1 2.3 4.4-4.6"/></g>
+  <g transform="translate(20 20)" stroke="#ff857f"><circle cx="10" cy="10" r="7"/><path d="M7.5 7.5l5 5m0-5-5 5"/></g>
+  <g transform="translate(40 20)" stroke="#f5c372"><circle cx="10" cy="10" r="7"/><path d="M10 6v4m0 3.5v.1" stroke-width="2"/></g>
+  <g transform="translate(60 20)" stroke="#95a3b7"><circle cx="10" cy="10" r="7"/><path d="M7 10h6"/></g>
+  <g transform="translate(0 40)" stroke="#64ebb0" stroke-width="4.5"><path d="M14.5 5L3 17l11.5 12M13 16l6 6L31 9"/></g>
+  <g transform="translate(38 40)" stroke="#0d1816" stroke-width="2"><circle cx="12" cy="12" r="11" fill="#64ebb0" stroke="none"/><path d="M7 12l3.5 3.5 7-7"/></g>
+  <g transform="translate(62 40)" stroke="#251315" stroke-width="2"><circle cx="12" cy="12" r="11" fill="#ff857f" stroke="none"/><path d="M8 8l8 8m0-8-8 8"/></g>
+  <g transform="translate(86 40)" stroke="#281a09" stroke-width="2.4"><circle cx="12" cy="12" r="11" fill="#f5c372" stroke="none"/><path d="M12 7v6m0 4v.1"/></g>
+  <g transform="translate(110 40)" stroke="#9ba9bc" stroke-width="1.8"><circle cx="12" cy="12" r="10" fill="#151920"/><path d="M8 12h8"/></g>
+  <g transform="translate(134 40)" stroke="#e5ebf5" stroke-width="1.65"><circle cx="18" cy="18" r="15.5"/></g>
+  <g transform="translate(174 40)" stroke="#64ebb0" stroke-width="7"><path d="M23 8L4 27l19 19M21 25l9 9L50 13"/></g>
+</svg>

@@ -1,0 +1,122 @@
+UndoCore 0.1.0   |   Windows and Linux
+
+Try your first recovery
+-----------------------
+
+Extract the whole UndoCore-0.1.0.zip folder. Leave UndoCore.pyz and the
+wheel together. If you downloaded the source, start with README.md.
+
+You'll need Python 3.10 or newer. The desktop needs Tk. If you work in a
+Git project, you'll also need Git.
+
+                          Windows                      Linux
+  Desktop demo            UndoCore.cmd                 python3 UndoCore.pyz ui --demo
+  Terminal demo           UndoCore Terminal.cmd        python3 UndoCore.pyz tui --demo
+
+On Windows, double-click either launcher. On Linux, run the command in the
+extracted folder. Both demos use a separate copy of a small game.
+
+A gate costs ten stars. The pilot has ten. Why won't it open?
+
+  1. Look at checkpoint #5. An equals sign disappeared from gate.py.
+  2. Click Test output or press Tab in the terminal to see the failed test.
+  3. Click Recover #4 and then Open recovery. In the terminal, press R,
+     then Y, then Q to see the path to the new folder.
+  4. Compare gate.py in the two folders. Your original files stay in place.
+
+To look around without running Python, open docs/UndoCore-Demo.html in a
+browser. See CLI.md for installation and terminal.md for keyboard shortcuts.
+
+Before you record real work
+---------------------------
+
+Check the file list first. Use .undocoreignore to skip private files.
+Windows ignores case in these rules. Linux matches case exactly.
+New rules only affect future saves. The default saves readable data.
+For encrypted history, signed backups and protected reports, set up your
+key first. See Protected mode in CLI.md. Read SECURITY.md before sharing.
+
+Watch edits saves your work. Watch + test asks before it starts testing
+automatically. Local tests can use your files and network. For tests in
+Docker with networking disabled, see Running tests in CLI.md.
+
+Upgrading from a preview? Open your existing project in the same folder.
+UndoCore recognizes earlier histories and exclusions. Existing hooks
+still need their original command. New hooks record its full path.
+Check that path before installing. Keep the hook file out of Git.
+
+Check the download
+------------------
+
+Windows    UndoCore-Check.cmd
+Linux      python3 scripts/check_local.py --extended --report
+
+These checks use temporary projects. Have Git, Node.js and Python with Tk
+available. Three tests in the sample game fail on purpose. Look at the
+final RESULT line in UndoCore-Check-*.txt. See docs/verification.md for
+help with the results.
+
+Optional checks for Codex and Claude Code
+-----------------------------------------
+
+Skip this section if you don't use either client.
+
+Windows    UndoCore-Clients.cmd
+Linux      python3 scripts/check_clients.py --guided
+
+The checker needs Git and Python with venv and pip. It installs the bundled
+wheel offline in a temporary environment, simulates hook events and checks
+available launchers. Press Enter at each LIVE prompt to stay offline.
+
+To check just one client, choose the matching command. On Linux use python3.
+
+  python scripts/check_clients.py --guided --client codex
+  python scripts/check_clients.py --guided --client claude
+
+If you choose a live check
+--------------------------
+
+Each client uses your usual signed-in account. It may use paid quota, send
+the prompt, instructions and workspace context to its provider, and keep
+transcripts or trust preferences. The checker uses separate test folders.
+You enter the prompt and decide which actions to approve.
+
+  1. Type LIVE CODEX or LIVE CLAUDE at the matching prompt. This opens two
+     sessions, one at a time. Press Enter when you're ready for each one.
+
+  2. In the first session, open /hooks and review the four project hooks.
+     Only approve the UndoCore commands the checker printed for this test
+     folder. If they differ or the hooks are missing, exit the client.
+
+  3. In the client, type this line exactly
+
+     Follow TASK.txt
+
+     Allow only the edit to sample.txt. If asked, approve it once. Let the
+     client make the change. Leave other watchers off. When the edit is
+     finished, type /exit to return to the checker.
+
+  4. The second session uses the launcher without project hooks. Enter the
+     same prompt, wait for the edit and type /exit.
+
+You can stop at a checker prompt with Ctrl+C.
+
+Read the client results
+-----------------------
+
+Open the newest UndoCore-results-*.txt next to this file. Check which
+clients you chose. If there's no final RESULT line, the run didn't finish.
+The report includes versions, results and checkpoint labels. Read it
+before sharing. Prompts and client transcripts stay out of the report.
+
+  PASSED       Both checks worked for each client you chose.
+  INCOMPLETE   A client was missing or you skipped a live check.
+  FAILED       Look for the first failed step. Check /hooks, the client
+               PATH, supported tools and your organization's settings.
+
+The first session needs a PostToolUse checkpoint containing the expected
+edit. A Stop label by itself doesn't count. The second needs a checkpoint
+before launch, a normal exit and the expected edit saved as Editing or Exit.
+Identical files can share one checkpoint, so one label can't tell you
+whether every event ran. Both checks also make a backup and recover the
+files before cleaning up.

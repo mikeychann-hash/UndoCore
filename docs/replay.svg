@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="400" viewBox="0 0 1152 400" role="img" aria-labelledby="title desc">
+<title id="title">UndoCore found a regression between checkpoints 4 and 5.</title>
+<desc id="desc">Four checks passed. The next three failed. In gate.py the greater-than-or-equal operator changed to greater-than.</desc>
+<defs>
+  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#2c353b"/></pattern>
+  <g id="pass"><circle r="14" fill="#76efaf" stroke="#101417" stroke-width="4"/><path d="M-5 0l3 3 7-7" stroke="#0d221e" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+  <g id="fail"><circle r="14" fill="#ff897e" stroke="#101417" stroke-width="4"/><path d="M-4 -4l8 8m-8 0l8-8" stroke="#27181c" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+</defs>
+<rect width="1152" height="400" rx="16" fill="#0c1012"/>
+<g fill="#eff2f3" font-family="Arial, sans-serif">
+ <path d="M56 27 42 41l14 14M55 41l8 8 16-19" stroke="#76efaf" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="94" y="51" font-size="30" font-weight="bold" letter-spacing="-1">Undo<tspan fill="#76efaf">Core</tspan></text>
+ <text x="1110" y="49" fill="#afbac1" text-anchor="end" font-size="18" font-family="monospace">Moonrunner  /  test_gate.py</text>
+ <path d="M0 81H1152" stroke="#2c343a"/>
+ <rect x="36" y="100" width="1080" height="114" fill="url(#grid)"/>
+ <path d="M88 128H576" stroke="#76efaf" stroke-width="3"/>
+ <path d="M576 128H639L676 184H738" stroke="#9ca7af" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+ <path d="M738 184H1064" stroke="#ff897e" stroke-width="3"/>
+ <circle cx="738" cy="184" r="22" fill="#432021" stroke="#ff897e"/>
+ <use href="#pass" x="88" y="128"/><use href="#pass" x="251" y="128"/><use href="#pass" x="413" y="128"/><use href="#pass" x="576" y="128"/>
+ <use href="#fail" x="738" y="184"/><use href="#fail" x="901" y="184"/><use href="#fail" x="1064" y="184"/>
+ <g font-size="17" font-family="monospace" text-anchor="middle" fill="#b9c4cc">
+ <text x="88" y="239">#01</text><text x="251" y="239">#02</text><text x="413" y="239">#03</text>
+ <text x="576" y="239" fill="#76efaf">#04</text><text x="738" y="239" fill="#ff897e">#05</text>
+ <text x="901" y="239">#06</text><text x="1064" y="239">#07</text>
+ </g>
+ <rect x="36" y="268" width="529" height="102" rx="10" fill="#122b23" stroke="#21523c"/>
+ <rect x="587" y="268" width="529" height="102" rx="10" fill="#301c1d" stroke="#55312f"/>
+ <text x="60" y="302" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#76efaf">#04   LAST PASS</text>
+ <text x="611" y="302" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#ff897e">#05   FIRST FAILURE</text>
+ <g font-size="24" font-family="monospace">
+ <text x="60" y="343">return stars <tspan fill="#76efaf" font-weight="bold">&gt;=</tspan> cost</text>
+ <text x="611" y="343">return stars <tspan fill="#ff897e" font-weight="bold">&gt;</tspan> cost</text>
+ </g>
+</g>
+</svg>

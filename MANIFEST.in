@@ -1,0 +1,7 @@
+include .gitignore .gitattributes LICENSE README.md CLI.md terminal.md START-HERE.txt
+include CHANGELOG.md CONTRIBUTING.md SECURITY.md run_undocore.py *.cmd
+recursive-include .github *.yml *.md
+include .github/ci/*.txt .github/ci/*.in .github/ci/package.json .github/ci/package-lock.json
+recursive-include docs *.md *.svg UndoCore-Demo.html
+recursive-include scripts *.py
+recursive-include tests *.py *.cjs
